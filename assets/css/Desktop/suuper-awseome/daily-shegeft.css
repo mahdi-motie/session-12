@@ -1,0 +1,123 @@
+section.shegeft-top-main .back-shegeft {
+  width: 100%;
+  max-width: 1650px;
+  height: 357px;
+  margin: 20px auto;
+}
+section.shegeft-top-main .back-shegeft .shegeft_Swiper {
+  background-image:
+    url(../../../img/shegeftangiz/deal-pattern.svg),
+    linear-gradient(180deg, #e6123d, #c60c31);
+  background-repeat: repeat-x;
+  border-radius: 10px;
+}
+section.shegeft-top-main .back-shegeft .shegeft_Swiper .swiper-wrapper {
+  background-color: transparent;
+  margin-right: 30px;
+  /* margin-left: 30px; */
+}
+
+section.shegeft-top-main
+  .back-shegeft
+  .shegeft_Swiper
+  .swiper-wrapper
+  .swiper-slide {
+  width: 100px;
+  height: 257px;
+  background-color: #fff;
+  margin-top: 70px;
+  padding: 20px;
+  position: relative;
+  border-radius: 10px;
+
+}
+section.shegeft-top-main
+  .back-shegeft
+  .shegeft_Swiper
+  .swiper-wrapper
+  .swiper-slide
+  svg {
+  position: absolute;
+  top: 15px;
+  right: 40px;
+}
+section.shegeft-top-main
+  .back-shegeft
+  .shegeft_Swiper
+  .swiper-wrapper
+  .swiper-slide
+  img {
+  width: 200px;
+  height: 200px;
+  position: absolute;
+  top: 40px;
+  right: 20px;
+  /* padding-right: 20px; */
+}
+
+.shegeft_Swiper .swiper-button-next {
+  color: rgb(151, 108, 108);
+  padding: 13px;
+  border-radius: 50%;
+}
+.shegeft_Swiper .swiper-button-prev {
+  color: rgb(151, 108, 108);
+  padding: 13px;
+  border-radius: 50%;
+}
+
+
+
+
+
+
+section.shegeft-top-main .back-shegeft .shegeft_Swiper .swiper-wrapper .swiper-slide .daily-shegeft-content {
+    width: 56%;
+    height: 57px;
+    position: absolute;
+    top: 75px;
+    left: 15px;
+    text-align: right;
+    padding-right: 20px;
+    font-size: 11px;
+}
+
+section.shegeft-top-main .back-shegeft .shegeft_Swiper .swiper-wrapper .swiper-slide .price-and-off p.org-prc {
+    width: 50%;
+    max-width: 70%;
+    height: 57px;
+    position: absolute;
+    bottom: 10px;
+    left: 20px;
+    padding-left: 10px;
+    text-align: left;
+    font-size: 17px;
+}
+section.shegeft-top-main .back-shegeft .shegeft_Swiper .swiper-wrapper .swiper-slide .price-and-off p.org-prc::before {
+    content: "۱۴%";
+    height: 20px;
+    width: 31px;
+    background-color: red;
+    padding: 4px 5px;
+    color: white;
+    line-height: 20px;
+    text-align: center;
+    border-radius: 20px;
+    font-size: 13.3px;
+    position: absolute;
+    top: -20px;
+    right: 0;
+}
+section.shegeft-top-main .back-shegeft .shegeft_Swiper .swiper-wrapper .swiper-slide .price-and-off .fake-price {
+    font-size: 13px;
+    text-decoration: line-through;
+    width: 10%;
+    /* height: ; */
+    color: silver;
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    padding-left: 10px;
+    text-align: left;
+
+}

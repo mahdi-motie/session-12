@@ -1,0 +1,71 @@
+section.q-subject {
+  width: 100%;
+  height: 273px;
+  background: linear-gradient(180deg, #e0e0e2, hsla(0, 0%, 100%, 0));
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  gap: 20px;
+}
+section.q-subject .bg {
+  width: 70%;
+  height: 273px;
+  background: url(../../../img/q/q-background.svg);
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  gap: 20px;
+}
+section.q-subject .q-mark {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+section.q-subject .q-mark div {
+  font-size: 18px;
+  color: #19bfd3;
+  width: 23px;
+  height: 23px;
+  border: 2px #19bfd3 solid;
+  text-align: center;
+  border-radius: 8px;
+  margin: 17px auto;
+}
+section.q-subject .text {
+  background-color: transparent;
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+section.q-subject .text span {
+  background-color: transparent;
+  text-align: center;
+  font-size: 19px;
+  color: #0c0c0c;
+  margin: 0px auto;
+}
+section.q-subject .text p {
+  background-color: transparent;
+  color: #81858b;
+  font-size: 12px;
+}
+section.q-subject input {
+  width: 522px;
+  height: 48px;
+  margin: 10px auto;
+  border: 1px solid rgba(128, 128, 128, 0.411);
+  border-radius: 6px;
+  padding: 17px;
+}
+section.q-subject input::placeholder{
+ color: #81858b9b;
+ font-size: 15px;
+
+}

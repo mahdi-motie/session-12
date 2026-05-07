@@ -1,0 +1,70 @@
+.first-ad{
+    width: 90%;
+    height: 4%;
+    display: grid;
+    justify-content: center;
+    gap: 10px;
+    margin: 2.5% auto;
+    grid-template-columns: repeat(2,50%);
+    grid-template-rows: repeat(2,50%);
+}
+
+.first-ad .ad-first-1{
+    height: 100%;
+    width: 100%;
+    grid-column: 1/2;
+    grid-row: 1/2;
+    border-radius: 8px;
+}
+
+.first-ad .ad-first-1 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.first-ad .ad-first-2{
+    height: 100%;
+    width: 100%;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    border-radius: 8px;
+}
+
+.first-ad .ad-first-2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.first-ad .ad-first-3{
+    height: 100%;
+    width: 100%;
+    grid-column: 2/3;
+    grid-row: 1/2;
+    border-radius: 8px;
+}
+
+.first-ad .ad-first-3 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.first-ad .ad-first-4{
+    height: 100%;
+    width: 100%;
+    grid-column: 2/3;
+    grid-row: 2/3;
+    border-radius: 8px;
+}
+
+.first-ad .ad-first-4 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}

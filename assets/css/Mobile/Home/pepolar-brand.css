@@ -1,0 +1,53 @@
+.pepolar-brand{
+    margin-top: 2.5%;
+    height: 2.5%;
+    border: 1px solid #f0f0f1;
+}
+
+.pepolar-brand .brand-text{
+    margin-bottom: 2.5%;
+    margin-top: 2.5%;
+}
+
+.pepolar-brand .brand-text h2{
+    font-weight: 600;
+    font-size: large;
+}
+
+
+.pepolar-brand .brand .brandslider_swiper .swiper-wrapper .swiper-slide{
+    height: 5%;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 2.5%;
+    display: flex;
+    flex-flow: column wrap;
+    padding: 0px;
+}
+
+.pepolar-brand .brand .brandslider_swiper .swiper-wrapper .swiper-slide a{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #e5e5e9;
+    border-radius: 8px;
+    background-color: #fff;
+    width: 100%;
+    height: 124px;
+}
+
+.pepolar-brand .brand .brandslider_swiper .swiper-wrapper .swiper-slide a img{
+    width: 73px;
+    height: 78px;
+    object-fit: contain;
+    position: absolute;
+    top: 15px;
+}
+
+.pepolar-brand .brand .brandslider_swiper .swiper-wrapper .swiper-slide a h4{
+    font-size: 13px;
+    font-weight: 500;
+    position: absolute;
+    bottom: 20px;
+}

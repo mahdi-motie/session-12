@@ -1,0 +1,11 @@
+header .header-conteiner .header-banner{
+    width: 100%;
+    height: 60px;
+    background-color:  #F2F3F5;
+}
+
+header .header-conteiner .header-banner img{
+    width: 100%;
+    height: 35px;
+    object-fit: cover;
+}

@@ -1,0 +1,77 @@
+.hot-in-hours {
+    width: 100%;
+    max-width: 1400px;
+    height: 430px;
+    position: relative;
+    margin: 30px auto;
+    /* background-color: red; */
+    padding: 20px;
+}
+.hot-in-hours .top-hot-txt  {
+    width: 100%;
+    height: 35px;
+    /* background-color: red; */
+    display: flex;
+    flex-flow: row nowrap;
+}
+.hot-in-hours .top-hot-txt svg {
+    width: 40px;
+    height: 40px;
+    padding-right: 10px;
+}
+.hot-in-hours .top-hot-txt p {
+    font-family: GIGI;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 35px;
+    padding-right: 10px;
+}
+
+.hot-in-hours .hot {
+    width: 100%;
+    height: 350px;
+
+}
+.hot-in-hours .hot .hot-ctg {
+    width: 100%;
+    max-width: 1600px;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 products per row */
+    grid-template-rows: repeat(3, auto);   /* 3 rows */
+    gap: 25px;
+    padding: 15px;
+    /* background-color: red; */
+    overflow: scroll;
+    scrollbar-width: none;
+    border: 1px solid #e9e9e2;
+    border-radius: 8px;
+
+}
+.hot-in-hours .hot .hot-ctg div {
+    width: 330px;
+    height: 86px;
+    background-color: #fff;
+    display: flex;
+    flex-flow: row nowrap;
+    
+}
+.hot-in-hours .hot .hot-ctg div img {
+    width: 86px;
+    height: 86px;
+}
+.hot-in-hours .hot .hot-ctg div .number {
+    font-family: GIGI;
+    font-size: 30px;
+    font-weight: 900;
+    color: lightblue;
+    margin-right: 10px;
+    line-height: 86px;
+}
+.hot-in-hours .hot .hot-ctg div .hot-names {
+    font-family: GIGI;
+    line-height: 86px;
+    margin-right: 15px;
+    font-size: 14px;
+}
+

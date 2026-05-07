@@ -1,0 +1,19 @@
+.header-my-digi{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    padding: 16px 20px;
+    z-index: 900;
+    background-color: #fff;
+}
+
+.header-my-digi .my-left-head{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    gap: 10px;
+}

@@ -1,0 +1,13 @@
+.add-desk-second{
+    width: 83%;
+    height: 150px;
+    margin: 0px auto;
+}
+
+.add-desk-second .second-ad-desk img{
+    width: 100%;
+    height: 100%;
+    margin: 0px auto;
+    cursor: pointer;
+    object-fit: cover;
+}

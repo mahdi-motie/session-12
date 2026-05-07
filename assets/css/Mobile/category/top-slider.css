@@ -1,0 +1,47 @@
+.top-bar {
+  width: 100%;
+  height: 48px;
+  /* background-color: teal; */
+  display: inline-block;
+  overflow: scroll;
+  padding-top: 10px;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+.top-bar > .top-navbar {
+  width: 150vw;
+  height: 100%;
+}
+.top-bar > .top-navbar > .navigation-tab {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-flow: row nowrap;
+}
+.top-bar > .top-navbar > .navigation-tab > div {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 2px;
+  padding-right: 2px;
+  border: 1px solid silver;
+  font-family: GIGI;
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  margin-left: 5px;
+  margin-right: 5px;
+  transition: 350ms;
+}
+.top-bar > .top-navbar > .navigation-tab > div:hover {
+  background-color: #E40138;
+  color: white;
+}
+.top-bar > .top-navbar > .navigation-tab > .bar-4 {
+  width: 170vw;
+}
+.top-bar > .top-navbar > .navigation-tab > .bar-3 {
+  width: 170vw;
+} 

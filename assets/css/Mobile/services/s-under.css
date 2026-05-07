@@ -1,0 +1,62 @@
+.s-under{
+    width: 90%;
+    height: 200px;
+    margin: 70px auto; 
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    gap: 20px;
+}
+
+.s-under .s-under-text{
+    width: 100%; 
+    height: 30px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: start;
+    gap: 15px;
+}
+
+.s-under .s-under-text h2{
+    font-size: 16px;
+    line-height: 40px;
+}
+
+.s-under .s-under-text span{
+    background-color: rgba(135, 175, 235, 0.555);
+    padding: 5px;
+    border-radius: 16px;
+    color: rgb(55, 0, 255);
+}
+
+.s-under .s-under-m .s-under-slider_swiper .swiper-wrapper .swiper-slide a{
+    width: 100%;
+    height: 113.5px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    border-radius: 16px;
+    background: #77676791;
+}
+
+.s-under .s-under-m .s-under-slider_swiper .swiper-wrapper .swiper-slide a span{
+    color: black;
+    white-space: wrap;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.s-under .s-under-m .s-under-slider_swiper .swiper-wrapper .swiper-slide a img{
+    width: 84px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.s-under .s-under-m .s-under-slider_swiper .swiper-wrapper .swiper-slide a p{
+    width: 100%;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    background-color: #f16501;
+    border-radius: 0 0 6px 6px ;
+}

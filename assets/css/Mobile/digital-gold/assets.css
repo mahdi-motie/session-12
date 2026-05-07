@@ -1,0 +1,91 @@
+section.assets {
+  width: 100%;
+  height: 125px;
+  
+}
+section.assets .assets-background {
+  width: 90%;
+  height: 124px;
+  background-image: url(../../../img/gold-background.webp);
+  background-position: center;
+  border-radius:8px;
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+section.assets .assets-background .gold-assets {
+  width: 90%;
+  height: 34px;
+
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+section.assets .assets-background .gold-assets span {
+  color: #ffd08f;
+  font-size: 12px;
+}
+section.assets .assets-background .gold-assets p {
+  color: #ffd08f;
+   font-size: 12px;
+}
+
+section.assets .assets-background .equivalent {
+  width: 90%;
+  height: 30px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+section.assets .assets-background .equivalent span {
+  color: #ffffff;
+  font-size: 14px;
+}
+section.assets .assets-background .equivalent p {
+  color: #ffffff;
+  font-size: 12px;
+}
+section.assets .assets-background .mojodi {
+  width: 100%;
+  height: 41px;
+  background-color: rgba(39, 36, 36, 0.349);
+  border-radius: 0 0 8px 8px;
+  padding: 10px;
+    display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;   
+}
+section.assets .assets-background .mojodi span {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+}
+section.assets .assets-background .mojodi .button{
+    background-color: rgb(191, 192, 193);
+    width: 40px;
+    height: 24px;
+   border-radius: 20px;
+   padding: 2.2px;
+   position: relative;
+   transition: 300ms;
+}
+
+section.assets .assets-background .mojodi .button .circle{
+    background-color: #ffffff;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: absolute;
+    right: 2px;
+    transition: 300ms;
+    
+}
+section.assets .assets-background .mojodi .button:active .circle{
+    transform: translateX(-15px);
+}
+section.assets .assets-background .mojodi .button:active{
+    background-color: rgb(196, 136, 46)  ;
+}

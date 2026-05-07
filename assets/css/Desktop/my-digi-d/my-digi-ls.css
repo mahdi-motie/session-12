@@ -1,0 +1,240 @@
+.my-digi-ls {
+  width: 60%;
+  height: 100%;
+}
+/* my warning */
+.my-warning {
+  width: 100%;
+  height: 40px;
+
+  border: 1px solid #0c0c0c21;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.my-warning p {
+  font-size: 13px;
+  color: orange;
+}
+/* my order */
+.my-order {
+  width: 100%;
+  height: 240px;
+  margin-top: 20px;
+  border: 1px solid #0c0c0c21;
+  border-radius: 8px;
+}
+
+.my-order .my-order-text {
+  display: flex;
+  height: 60px;
+  width: 90%;
+  margin: 0 auto;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  line-height: 60px;
+}
+
+.my-order .my-order-text h2 {
+  font-size: 16px;
+  border-bottom: 2px solid #ef394e;
+}
+
+.my-order .my-order-text a {
+  color: rgb(10, 215, 215);
+}
+
+.my-order .my-order-main {
+  width: 90%;
+  height: 120px;
+  margin: 40px auto;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+}
+
+.my-order .my-order-main .card-my-order {
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+}
+/* my list */
+.my-list {
+  width: 100%;
+  height: 545px;
+  padding: 10px;
+  /* border-top: 10px solid rgba(128, 128, 128, 0.275); */
+   margin-top: 20px;
+  border: 1px solid #0c0c0c21;
+  border-radius: 8px;
+}
+
+.my-list .my-list-forosh .my-list_swiper {
+  width: 100%;
+  height: 5%;
+  margin: 2% auto;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.my-list .my-list-forosh .my-list_swiper .swiper-slide {
+  width: 20%;
+  height: 100%;
+  outline: unset;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.my-list .my-list-forosh .my-list_swiper .swiper-slide img {
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.my-list .my-list-forosh .my-list_swiper .swiper-slide .my-list-body {
+  background: #fff;
+  height: 180px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.my-list .my-list-forosh .my-list_swiper .swiper-slide .my-list-body p {
+  font-size: 11px;
+  font-weight: lighter;
+  margin-bottom: 15px;
+  margin-top: 15%;
+}
+
+.my-list
+  .my-list-forosh
+  .my-list_swiper
+  .swiper-slide
+  .my-list-body
+  .add-my-list {
+  border: 1px solid #ef394e;
+  border-radius: 8px;
+}
+
+.my-list
+  .my-list-forosh
+  .my-list_swiper
+  .swiper-slide
+  .my-list-body
+  .add-my-list
+  a {
+  color: #ef394e;
+  font-size: 12px;
+}
+
+.my-list .my-list-text {
+  width: 95%;
+  height: 30px;
+  margin: 30px auto;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+}
+
+.my-list .my-list-text h2 {
+  font-size: 14px;
+  font-weight: bold;
+  border-bottom: 2px solid #ef394e;
+}
+
+.my-list .my-list-text a {
+  color: rgb(16, 173, 173);
+}
+/* my mosst kharid */
+.my-most-kharid {
+  width: 100%;
+  height: 540px;
+  padding: 10px;
+   margin-top: 20px;
+  border: 1px solid #0c0c0c21;
+  border-radius: 8px;
+}
+
+.my-most-kharid .my-most-kharid-forosh .my-most-kharid_swiper {
+  width: 100%;
+  height: 5%;
+  margin: 2% auto;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.my-most-kharid .my-most-kharid-forosh .my-most-kharid_swiper .swiper-slide {
+  width: 20%;
+  height: 100%;
+  outline: unset;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.my-most-kharid .my-most-kharid-forosh .my-most-kharid_swiper .swiper-slide img {
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.my-most-kharid .my-most-kharid-forosh .my-most-kharid_swiper .swiper-slide .my-most-kharid-body {
+  background: #fff;
+  height: 180px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.my-most-kharid .my-most-kharid-forosh .my-most-kharid_swiper .swiper-slide .my-most-kharid-body p {
+  font-size: 11px;
+  font-weight: lighter;
+  margin-bottom: 15px;
+  margin-top: 15%;
+}
+
+.my-most-kharid
+  .my-most-kharid-forosh
+  .my-most-kharid_swiper
+  .swiper-slide
+  .my-most-kharid-body
+  .add-my-most-kharid {
+  border: 1px solid #ef394e;
+  border-radius: 8px;
+}
+
+.my-most-kharid
+  .my-most-kharid-forosh
+  .my-most-kharid_swiper
+  .swiper-slide
+  .my-most-kharid-body
+  .add-my-most-kharid
+  a {
+  color: #ef394e;
+  font-size: 12px;
+}
+
+.my-most-kharid .my-most-kharid-text {
+  width: 95%;
+  height: 30px;
+  margin: 30px auto;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+}
+
+.my-most-kharid .my-most-kharid-text h2 {
+  font-size: 14px;
+  font-weight: bold;
+  border-bottom: 2px solid #ef394e;
+}
+
+.my-most-kharid .my-most-kharid-text a {
+  color: rgb(16, 173, 173);
+}

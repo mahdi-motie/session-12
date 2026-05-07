@@ -1,0 +1,44 @@
+.s-install{
+    width: 95%;
+    height: 230px;
+    padding: 16px 0 16px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 15px;
+    margin: 0 auto;
+}
+
+.s-install .s-install-text{
+    font-size: 12px;
+}
+
+.s-install .s-install-m .s-install-slider_swiper .swiper-wrapper .swiper-slide{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+
+.s-install .s-install-m .s-install-slider_swiper .swiper-wrapper .swiper-slide a{
+    display: flex;
+    flex-flow: column nowrap;
+    background-color: rgba(128, 128, 128, 0.147);
+    border-radius: 16px;
+    align-items: center;
+    gap: 25px;
+    height: 150px;
+}
+
+.s-install .s-install-m .s-install-slider_swiper .swiper-wrapper .swiper-slide a img{
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+}
+
+
+.s-install .s-install-m .s-install-slider_swiper .swiper-wrapper .swiper-slide a span{
+    font-size: 12px;
+    color: black;
+    padding-top: 10px;
+    white-space: wrap;
+}

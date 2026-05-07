@@ -1,0 +1,30 @@
+section.footer-nav{
+    width: 100%;
+    height: 67px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    gap: 1px ;
+    border-top: 1px solid #84848444;
+    position: fixed;
+    bottom: 0px;
+    background-color: rgb(255, 255, 255);
+    z-index: 999999;
+}
+section.footer-nav a{
+    width: 33%;
+display: flex;
+flex-direction: column;
+margin-top: 5px;
+gap: 7px;
+
+}
+section.footer-nav a svg{
+margin: 0px auto;
+}
+section.footer-nav a p{
+    font-size: 12px;
+    color: #848484;
+    text-align: center;
+    
+}

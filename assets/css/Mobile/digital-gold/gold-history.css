@@ -1,0 +1,22 @@
+section.gold-history {
+  width: 90%;
+  height: 48px;
+  border: rgb(2, 114, 117) 1px solid;
+  border-radius: 6px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 90px;
+}
+section.gold-history img {
+  width: 20px;
+  color: rgb(2, 114, 117);
+}
+section.gold-history span {
+  color: rgb(2, 114, 117);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 47px;
+}

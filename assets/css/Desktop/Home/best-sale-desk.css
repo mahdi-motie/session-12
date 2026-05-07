@@ -1,0 +1,111 @@
+.best-sale-desktop {
+  width: 90%;
+  max-width: 1700px;
+  height: 450px;
+  margin: 60px auto;
+  background-color: #dc304e;
+  border-radius: 16px;
+}
+
+
+
+.best-sale-desktop
+  .best-desk-forosh {
+    background-color: #dc304e;
+    border-radius: 16px !important;
+  }
+.best-sale-desktop
+  .best-desk-forosh
+  .best-desk_swiper
+  .swiper-wrapper
+  .swiper-slide {
+  width: 100%;
+  height: 380px;
+  padding: 8px;
+  background-color: #fff !important;
+  /* margin: 50px 0; */
+  border-radius: 8px !important;
+}
+
+.best-sale-desktop .best-desk-forosh .best-desk_swiper .swiper-wrapper {
+  width: 100% !important;
+  margin-top: 36px;
+}
+
+.best-sale-desktop
+  .best-desk-forosh
+  .best-desk_swiper
+  .swiper-wrapper
+  .best-desk-slide1 {
+  background-color: #dc304e !important;
+  
+}
+
+.best-sale-desktop
+  .best-desk-forosh
+  .best-desk_swiper
+  .swiper-wrapper
+  .best-desk-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.best-sale-desktop
+  .best-desk-forosh
+  .best-desk_swiper
+  .swiper-wrapper
+  .best-desk-card
+  img {
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.best-sale-desktop
+  .best-desk-forosh
+  .best-desk_swiper
+  .swiper-wrapper
+  .best-desk-card
+  .best-desk-body
+  p {
+  font-size: 11px;
+  font-weight: lighter;
+  line-height: 145%;
+  white-space: wrap;
+  margin-top: 8px;
+  position: absolute;
+  bottom: 60px;
+}
+.best-sale-desktop
+  .best-desk-forosh
+  .best-desk_swiper
+  .swiper-wrapper
+  .best-desk-card
+  .best-desk-body span {
+    font-size: 16px;
+    position: absolute;
+    bottom: 18px;
+    left: 25px;
+  }
+
+.best-sale-desktop
+  .best-desk-forosh
+  .best-desk_swiper
+  .swiper-wrapper
+  .best-desk-card
+  .best-desk-body {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  padding: 10px;
+}
+
+.best-sale-desktop .best-desk-forosh .best-desk-slide1 svg {
+  background-color: transparent;
+  margin-top: 25px;
+}

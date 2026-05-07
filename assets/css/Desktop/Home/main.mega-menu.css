@@ -1,0 +1,217 @@
+
+nav .nav-desktop .nav-bar .page-menu .sub-menu {
+  position: relative;
+  width: 150px;
+  height: 52.5px;
+}
+
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu {
+  width: 180px;
+  height: 0px;
+  background-color: #f5f5f5;
+  position: absolute;
+  top: 54px;
+  border-bottom-right-radius: 12px;
+  display: none;
+}
+
+nav .nav-desktop .nav-bar .page-menu .sub-menu:hover .sub-sub-menu {
+  height: 582px;
+  display: flex;
+ 
+  flex-direction: column;
+  gap: 2px;
+  
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li {
+  width: 180px;
+  background-color: #f5f5f5;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  transition: 300ms;
+  border-bottom-right-radius: 12px;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li:hover {
+  background-color: white;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li:hover path {
+  fill: #ef394e;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li:hover a {
+  color: #ef394e;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li svg {
+  width: 16px;
+  height: 16px;
+  background-color: transparent;
+  margin-top: 5px;
+  transition: 300ms;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li svg path {
+  fill: #3f4064;
+  transition: 300ms;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li a {
+  font-size: 12px;
+  color: #3f4064;
+  background-color: transparent;
+  height: 28px;
+  line-height: 28px;
+  transition: 300ms;
+}
+/* sub sub menu */
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li .sub-sub-ul {
+  width: 0;
+  height: 592px;
+   background-color: rgb(255, 255, 255);
+  position: absolute;
+  right: 180px;
+  top: 0px;
+  border-bottom-left-radius: 12px;
+  display: flex;
+  transition: 300ms;
+  overflow-y: scroll;
+  flex-flow: column nowrap;
+  gap: 30px;
+  /* padding: 10px; */
+  scrollbar-width: none;
+}
+nav
+  .nav-desktop
+  .nav-bar
+  .page-menu
+  .sub-menu
+  .sub-sub-menu
+  li:hover
+  .sub-sub-ul {
+  width: 70vw;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li .sub-sub-ul h2 {
+  color: #007aff;
+  font-size: 12px;
+  height: 20px;
+  width: fit-content;
+  background-color: transparent;
+  margin-right: 10px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  line-height: 27px;
+  gap: 7px;
+    cursor: pointer;
+  transition: 300ms;
+  white-space: nowrap;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li .sub-sub-ul h2:hover{
+  scale: 1.1;
+  transform: translateX(-10px);
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li .sub-sub-ul h2:hover svg{
+  transform: translateX(-30px);
+}
+/* nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li .sub-sub-ul h2 svg{
+
+} */
+nav .nav-desktop .nav-bar .page-menu .sub-menu .sub-sub-menu li .sub-sub-ul h2 svg path{
+   stroke: #007aff;
+   fill: #007aff;
+   color: #007aff ;
+}
+nav
+  .nav-desktop
+  .nav-bar
+  .page-menu
+  .sub-menu
+  .sub-sub-menu
+  li
+  .sub-sub-ul
+  .container {
+    
+  display: flex;
+  /* flex-direction: row; */
+  flex-flow: row wrap;
+  justify-content: space-between;
+background-color: transparent;
+  
+}
+nav
+  .nav-desktop
+  .nav-bar
+  .page-menu
+  .sub-menu
+  .sub-sub-menu
+  li
+  .sub-sub-ul
+  .container
+  .flex-column {
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+  gap: 20px;
+  margin-right: 10px;
+}
+nav
+  .nav-desktop
+  .nav-bar
+  .page-menu
+  .sub-menu
+  .sub-sub-menu
+  li
+  .sub-sub-ul
+  .container
+  .flex-column
+  span {
+  font-size: 14px;
+  color: #0c0c0c;
+  border-right: #ef394e 2px solid;
+  background-color: transparent;
+  text-align: center;
+  width: 200px;
+  height: fit-content;
+  cursor: pointer;
+}
+nav
+  .nav-desktop
+  .nav-bar
+  .page-menu
+  .sub-menu
+  .sub-sub-menu
+  li
+  .sub-sub-ul
+  .container
+  .flex-column
+  span:hover {
+  color: #ef394e;
+}
+nav
+  .nav-desktop
+  .nav-bar
+  .page-menu
+  .sub-menu
+  .sub-sub-menu
+  li
+  .sub-sub-ul
+  .container
+  .flex-column
+  p {
+  color: #81858b;
+  font-size: 12px;
+  text-align: center;
+  background-color: transparent;
+    cursor: pointer;
+}
+nav
+  .nav-desktop
+  .nav-bar
+  .page-menu
+  .sub-menu
+  .sub-sub-menu
+  li
+  .sub-sub-ul
+  .container
+  .flex-column
+  p:hover {
+    color: #ef394e;
+}

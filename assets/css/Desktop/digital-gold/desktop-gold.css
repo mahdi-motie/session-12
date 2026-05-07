@@ -1,0 +1,26 @@
+@import url(./display-none/gold-d-main-none.css);
+@import url(./display-none/gold-d-profile-none.css);
+@import url(./gold-banner-slider.css);
+@import url(./nav-gold-dir.css);
+
+/* desktop main right side start  */
+@import url(./d-gold-rs.css);
+@import url(../../mobile/digital-gold/gold-price.css);
+@import url(../../mobile/digital-gold/assets.css);
+@import url(../../mobile/digital-gold/gold-request.css);
+@import url(../../mobile/digital-gold/authentication.css);
+@import url(../../mobile/digital-gold/chart.css);
+@import url(../../mobile/digital-gold/gold-history.css);
+/* desktop main right side end */
+/* desktop main left side start */
+@import url(./d-gold-ls.css);
+@import url(../../mobile/digital-gold/trade.css);
+@import url(../../mobile/digital-gold/gold-input.css);
+
+/* desktop main left side end */
+@import url(./d-main-footer.css);
+/* desktop profile middle start */
+@import url(../../mobile/digital-gold/gold-name-wallet.css);
+@import url(../../mobile/digital-gold/gold-profile-flex.css);
+/* desktop profile middle end */
+@import url(./d-gold-profile-middle.css);

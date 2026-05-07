@@ -1,0 +1,80 @@
+section.gold-name-wallet {
+  width: 100%;
+  height: 176px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 8px rgba(146, 146, 146, 0.118) solid;
+}
+section.gold-name-wallet .gold-profile {
+  height: 50%;
+  border-bottom: 1px rgba(170, 170, 170, 0.318) solid;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 12px;
+}
+section.gold-name-wallet .gold-profile-wallet {
+  height: 50%;
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 12px;
+}
+section.gold-name-wallet .gold-profile svg{
+  width: 24px;
+  margin-top: 15px;
+}
+section.gold-name-wallet .gold-profile-wallet img{
+ width: 20px;
+ 
+}
+
+section.gold-name-wallet .gold-profile .container {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 5px;
+}
+section.gold-name-wallet .gold-profile-wallet .container {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 15px;
+}
+section.gold-name-wallet .gold-profile .container span{
+font-size: 14px;
+font-weight: 600;
+color: #23254e;
+}
+section.gold-name-wallet .gold-profile .container p{
+  color: rgb(192, 194, 197);
+  font-size: 12px;
+}
+section.gold-name-wallet .gold-profile-wallet .container span{
+font-size: 14px;
+font-weight: 600;
+color: #23254e;
+}
+section.gold-name-wallet .gold-profile-wallet .container p{
+  font-size: 14px;
+  color: rgb(1, 73, 75);
+}
+section.gold-name-wallet .gold-profile-wallet .witdraw{
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 7px;
+  height: 30px;
+  margin-top: 28px;
+  margin-right: 20px;
+}
+section.gold-name-wallet .gold-profile-wallet .witdraw p{
+  font-size: 14px;
+    color: rgb(1, 73, 75);
+    font-weight: 600;
+    margin-top: 3px;
+}
+section.gold-name-wallet .gold-profile-wallet .witdraw img{
+  width: 11px;
+}

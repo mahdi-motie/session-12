@@ -1,0 +1,504 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  color: unset;
+  direction: rtl;
+  font-family: iranyekan;
+  background: #ffff;
+  font-weight: 500;
+  font-size: 12px;
+  font-family: iranyekanwebmedium;
+}
+@font-face {
+  font-family: iranyekanwebmedium;
+  src: url(../font/iranyekanwebmedium.2d4f96e5.2d4f96e5.woff);
+}
+footer {
+  width: 100%;
+  height: 1158px;
+  margin-top: 50px;
+  padding: 32px 0;
+}
+footer div.top {
+  width: 1630px;
+  height: 40px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  margin: 0 auto;
+}
+footer div.top img {
+  width: 195px;
+  height: 30px;
+}
+footer div.top div.back-button {
+  width: 138px;
+  height: 40px;
+}
+footer div.top div.back-button a {
+  width: 138px;
+  height: 40px;
+  display: inline-block;
+  border: 1px solid rgba(190, 188, 188, 0.527);
+  border-radius: 10px;
+  color: rgba(168, 168, 168);
+  text-align: center;
+  line-height: 40px;
+}
+footer div.info {
+  width: 1636px;
+  height: 26px;
+  margin: 20px auto;
+}
+footer div.info p {
+  width: fit-content;
+  height: 26px;
+  display: inline-flex;
+  line-height: 26px;
+  align-items: center;
+  vertical-align: middle;
+}
+footer div.info p.tell-2::after {
+  content: "";
+  width: 1px;
+  height: 15px;
+  background-color: #888;
+
+  margin: 0 10px;
+  line-height: 15px;
+}
+footer div.info p.tell-2::before {
+  content: "";
+  width: 1px;
+  height: 15px;
+  background-color: #888;
+  margin: 0 10px;
+}
+footer div.buy-info {
+  width: 1636px;
+  height: 103px;
+  margin: 0 auto;
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+footer div.buy-info img {
+  display: block;
+  margin: 10px auto;
+}
+footer div.other-parts {
+  width: 1636px;
+  height: 270px;
+  margin: 50px auto;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+}
+footer div.other-parts h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+footer div.other-parts p {
+  font-size: 14px;
+  color: #adadad;
+  margin-bottom: 20px;
+}
+footer div.other-parts .socialmedia-logos {
+  width: 328px;
+  height: 40px;
+}
+footer div.other-parts .email input {
+  width: 266px;
+  height: 48px;
+  background-color: #f0f0f1;
+  color: #888;
+  border-radius: 8px;
+  vertical-align: middle;
+  border: none;
+  padding: 0 20px;
+  font-size: 15px;
+}
+footer div.other-parts .email a {
+  width: 55px;
+  height: 48px;
+  display: inline-block;
+  background-color: #e7e7e7;
+  vertical-align: middle;
+  margin-right: 10px;
+  color: white;
+  font-size: 15px;
+  line-height: 48px;
+  text-align: center;
+  border-radius: 8px;
+}
+footer div.download-digikala {
+  width: 1636px;
+  height: 76px;
+  background-color: #3c4b6d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+footer div.download-digikala .topic {
+  width: fit-content;
+  height: 76px;
+  background-color: #3c4b6d;
+}
+footer div.download-digikala .topic img {
+  width: 44px;
+  height: 44px;
+  vertical-align: middle;
+  background-color: #3c4b6d;
+  margin-right: 26px;
+}
+footer div.download-digikala h2 {
+  display: inline-block;
+  line-height: 76px;
+  background-color: #3c4b6d;
+  color: white;
+  font-size: 20px;
+  margin-right: 16px;
+}
+footer div.downloader-apps {
+  background-color: #3c4b6d;
+}
+footer div.downloader-apps img {
+  width: 142px;
+  height: 44px;
+  margin-right: 15px;
+  vertical-align: middle;
+}
+footer div.downloader-apps img.more-apps {
+  width: 42px;
+  height: 44px;
+  margin-left: 20px;
+}
+footer div.discribe {
+  width: 1636px;
+  margin: 0 auto;
+  margin-top: 150px;
+  display: flex;
+  justify-content: space-between;
+  padding: 32px 0;
+  border-top: 1px solid rgba(221, 221, 221, 0.603);
+  border-bottom: 1px solid rgba(221, 221, 221, 0.603);
+}
+footer div.discribe .Organizations img {
+  width: 105px;
+  height: 115px;
+  border: 1px solid rgb(211, 211, 211);
+  padding: 16px;
+  margin-right: 8px;
+  border-radius: 10px;
+}
+footer div.discribe div.text-box h2 {
+  font-size: 20px;
+}
+footer div.discribe div.text-box p {
+  width: 1128px;
+  height: 110px;
+  line-height: 30px;
+  color: #888;
+}
+footer div.discribe div.text-box span {
+  color: #19bfd3;
+  margin-top: 10px;
+  font-weight: 600;
+}
+footer div.discribe .Organizations {
+  width: 468px;
+  height: 109px;
+}
+footer div.rules {
+  width: 100%;
+  padding: 32px 0;
+  text-align: center;
+  color: #9c9c9c;
+  font-size: 11px;
+}
+footer div.Companies {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  background: #fff;
+  direction: rtl;
+  justify-content: center;
+  background-color: #f0f0f1;
+}
+footer div.Companies img {
+  max-width: 145px;
+  height: 20px;
+  background-color: #f0f0f1;
+}
+footer div.Companies a {
+  width: 186px;
+  height: 80px;
+  padding: 0 20px;
+  text-align: center;
+  line-height: 80px;
+  background-color: #f0f0f1;
+}
+@media (max-width: 1674px) {
+  footer {
+    width: 100%;
+    height: 1158px;
+    margin-top: 50px;
+    padding: 32px 0;
+  }
+  footer div.top {
+    width: 95%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    margin: 0 auto;
+  }
+  footer div.top img {
+    width: 195px;
+    height: 30px;
+  }
+  footer div.top div.back-button {
+    width: 138px;
+    height: 40px;
+  }
+  footer div.top div.back-button a {
+    width: 138px;
+    height: 40px;
+    display: inline-block;
+    border: 1px solid rgba(190, 188, 188, 0.527);
+    border-radius: 10px;
+    color: rgba(168, 168, 168);
+    text-align: center;
+    line-height: 40px;
+  }
+  footer div.info {
+    width: 95%;
+    height: 26px;
+    margin: 20px auto;
+  }
+  footer div.info p {
+    width: fit-content;
+    height: 26px;
+    display: inline-flex;
+    line-height: 26px;
+    align-items: center;
+    vertical-align: middle;
+  }
+  footer div.info p.tell-2::after {
+    content: "";
+    width: 1px;
+    height: 15px;
+    background-color: #888;
+
+    margin: 0 10px;
+    line-height: 15px;
+  }
+  footer div.info p.tell-2::before {
+    content: "";
+    width: 1px;
+    height: 15px;
+    background-color: #888;
+    margin: 0 10px;
+  }
+  footer div.buy-info {
+    width: 95%;
+    height: 103px;
+    margin: 0 auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+  footer div.buy-info img {
+    display: block;
+    margin: 10px auto;
+  }
+  footer div.other-parts {
+    width: 95%;
+    height: 270px;
+    margin: 50px auto;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+  }
+  footer div.other-parts h2 {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  footer div.other-parts p {
+    font-size: 14px;
+    color: #adadad;
+    margin-bottom: 20px;
+  }
+  footer div.other-parts .socialmedia-logos {
+    width: 328px;
+    height: 40px;
+  }
+  footer div.other-parts .email input {
+    width: 266px;
+    height: 48px;
+    background-color: #f0f0f1;
+    color: #888;
+    border-radius: 8px;
+    vertical-align: middle;
+    border: none;
+    padding: 0 20px;
+    font-size: 15px;
+  }
+  footer div.other-parts .email a {
+    width: 55px;
+    height: 48px;
+    display: inline-block;
+    background-color: #e7e7e7;
+    vertical-align: middle;
+    margin-right: 10px;
+    color: white;
+    font-size: 15px;
+    line-height: 48px;
+    text-align: center;
+    border-radius: 8px;
+  }
+  footer div.download-digikala {
+    width: 100%;
+    height: 76px;
+    background-color: #3c4b6d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  footer div.download-digikala .topic {
+    width: fit-content;
+    height: 76px;
+    background-color: #3c4b6d;
+  }
+  footer div.download-digikala .topic img {
+    width: 44px;
+    height: 44px;
+    vertical-align: middle;
+    background-color: #3c4b6d;
+    margin-right: 26px;
+  }
+  footer div.download-digikala h2 {
+    display: inline-block;
+    line-height: 76px;
+    background-color: #3c4b6d;
+    color: white;
+    font-size: 20px;
+    margin-right: 16px;
+  }
+  footer div.downloader-apps {
+    background-color: #3c4b6d;
+  }
+  footer div.downloader-apps img {
+    width: 142px;
+    height: 44px;
+    margin-right: 15px;
+    vertical-align: middle;
+  }
+  footer div.downloader-apps img.more-apps {
+    width: 42px;
+    height: 44px;
+    margin-left: 20px;
+  }
+  footer div.discribe {
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 0;
+    border-top: 1px solid rgba(221, 221, 221, 0.603);
+    border-bottom: 1px solid rgba(221, 221, 221, 0.603);
+  }
+  footer div.discribe .Organizations img {
+    width: 105px;
+    height: 115px;
+    border: 1px solid rgb(211, 211, 211);
+    padding: 16px;
+    margin-right: 8px;
+    border-radius: 10px;
+  }
+  footer div.discribe div.text-box {
+    width: 60%;
+  }
+  footer div.discribe div.text-box h2 {
+    font-size: 20px;
+  }
+  footer div.discribe div.text-box p {
+    width: 100%;
+    height: 110px;
+    line-height: 30px;
+    color: #888;
+  }
+  footer div.discribe div.text-box span {
+    color: #19bfd3;
+    margin-top: 10px;
+    font-weight: 600;
+  }
+  footer div.discribe .Organizations {
+    width: 468px;
+    height: 109px;
+  }
+  footer div.rules {
+    width: 100%;
+    padding: 32px 0;
+    text-align: center;
+    color: #9c9c9c;
+    font-size: 11px;
+  }
+  footer div.Companies {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    direction: rtl;
+    justify-content: center;
+    background-color: #f0f0f1;
+  }
+  footer div.Companies img {
+    max-width: 145px;
+    height: 20px;
+    background-color: #f0f0f1;
+  }
+  footer div.Companies a {
+    width: 190px;
+    height: 80px;
+    padding: 0 20px;
+    text-align: center;
+    line-height: 80px;
+    background-color: #f0f0f1;
+  }
+}
+@media (min-width: 1703px) {
+  footer div.Companies {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    background: #fff;
+    direction: rtl;
+    justify-content: center;
+    background-color: #f0f0f1;
+  }
+  footer div.Companies a {
+    width: 10%;
+    height: 80px;
+    padding: 0 20px;
+    text-align: center;
+    line-height: 80px;
+    background-color: #f0f0f1;
+  }
+}
+@media (max-width: 1023px) {
+  footer{
+    display: none;
+  }
+}

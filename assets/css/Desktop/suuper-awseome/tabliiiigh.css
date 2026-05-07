@@ -1,0 +1,21 @@
+section.tabliiiigh{
+  width: 100%;
+  max-width: 1650px;
+  height: 64px;
+  /* position: relative; */
+  /* background-color: red; */
+  margin: 30px auto;
+  cursor: pointer;
+}
+section.tabliiiigh .suggest-main-banner {
+    width: 100%;
+    max-width: 1650px;
+    height: 100px;
+    
+}
+section.tabliiiigh .suggest-main-banner svg {
+    background-color: #cfb8cf;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}

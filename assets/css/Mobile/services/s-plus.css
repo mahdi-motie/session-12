@@ -1,0 +1,36 @@
+.s-plus{
+    width: 90%;
+    height: 100px;
+    padding: 16px;
+    margin: 0 auto;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: start;
+    gap: 15px;
+    background-color: #c45fbc11;
+    border-radius: 16px;
+    border: 1px solid #c45fbb;
+}
+
+.s-plus .f-line{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+
+.s-plus .f-line span{
+    font-size: 12px;
+    line-height: 150%;
+    font-weight: bold;
+    padding-top: 5px;
+}
+
+.s-plus .f-line a{
+    color: #c45fbb;
+}
+
+.s-plus .s-line{
+    font-size: 12px;
+}

@@ -1,0 +1,25 @@
+.s-price{
+    width: 95%;
+    height: 280px;
+    padding: 16px 0 16px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 15px;
+    margin: 0 auto;
+}
+
+.s-price .s-price-text{
+    font-size: 12px;
+}
+
+.s-price .s-price-m .s-price-slider_swiper .swiper-wrapper .swiper-slide{
+    width: 100%;
+    height: 200px;
+    border-radius: 16px;
+    /* object-fit: cover; */
+}
+
+.s-price .s-price-m .s-price-slider_swiper .swiper-wrapper .swiper-slide a img{
+    border-radius: 16px;
+    object-fit: fill;
+}

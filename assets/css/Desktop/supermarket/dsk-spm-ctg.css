@@ -1,0 +1,55 @@
+.dsk-ctg-items {
+    width: 100%;
+    height: 600px;
+    /* background-color: olive; */
+}
+.dsk-ctg-items > p {
+    margin: 30px auto;
+    text-align: center;
+    font-weight: 400;
+    font-size: 20px;
+}
+.dsk-ctg-items .desktop-_ctgSwiper {
+    width: 100%;
+    max-width: 1400px;
+    height: 425px;
+    /* background-color: lightblue; */
+    margin: 60px auto;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+.dsk-ctg-items > .desktop-_ctgSwiper > .swiper-wrapper {
+    width: 110vw;
+    height: 350px;
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 50px;
+    padding: 10px;
+    padding-right: 10px;
+    /* background-color: yellow; */
+}
+.dsk-ctg-items > .desktop-_ctgSwiper > .swiper-wrapper > div {
+    width: 110px;
+    height: 100%;
+    background-color: transparent;
+    
+    position: relative;
+    cursor: pointer;
+}
+.dsk-ctg-items > .desktop-_ctgSwiper > .swiper-wrapper > div > a {
+    color: black;
+    padding-bottom: 20px;
+}
+.dsk-ctg-items > .desktop-_ctgSwiper > .swiper-wrapper > div > a > img {
+    width: 120px;
+    height: 120px;
+    align-items: center;
+    margin: 10px auto;
+}
+.dsk-ctg-items > .desktop-_ctgSwiper > .swiper-wrapper > div > p {
+    font-family: GIGI;
+    font-size: 13px;
+    text-align: center;
+    
+}

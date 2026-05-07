@@ -1,0 +1,39 @@
+section.trade {
+  width: 90%;
+  height: 42px;
+  margin: 10px auto;
+  background-color: rgb(255, 208, 143);
+  display: flex;
+  flex-flow: row-reverse;
+  gap: 2px;
+  justify-content: space-around;
+  border-radius: 6px;
+  padding: 4px;
+}
+section.trade .gold-buy {
+  border-radius: 4px;
+  width: 49%;
+  height: 34px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(1, 73, 75);
+  text-align: center;
+  line-height: 34px;
+  font-size: 12px;
+  transition: 300ms;
+}
+section.trade .gold-sell {
+  width: 49%;
+  height: 34px;
+  border-radius: 4px;
+  color: rgb(1, 73, 75);
+  text-align: center;
+  line-height: 34px;
+  font-size: 12px;
+  transition: 300ms;    
+}
+section.trade:active .gold-sell{
+  background-color: rgb(255, 255, 255);
+}
+section.trade:active .gold-buy{
+    background-color: transparent;
+}

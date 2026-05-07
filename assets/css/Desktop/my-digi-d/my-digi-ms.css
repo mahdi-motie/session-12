@@ -1,0 +1,9 @@
+.my-digi-ms{
+    width: 70%;
+    height: 1420px;
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    gap: 30px;
+    margin: 10px auto;
+}

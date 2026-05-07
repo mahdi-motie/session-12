@@ -1,0 +1,112 @@
+section.monthly-etebar {
+  width: 90%;
+  max-width: 550px;
+  margin: 0 auto;
+}
+.monthly-etebar .month-year-etebar {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  /* padding: 15px; */
+  gap: 10px;
+  /* padding: 10px; */
+}
+.monthly-etebar .month-year-etebar div {
+  border-radius: 10px;
+  background-image: url(../../../img/etebar/download.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 104px;
+  background-color: #6b20ff;
+  padding-top: 3px;
+  padding-right: 4px;
+  position: relative;
+}
+.monthly-etebar .month-year-etebar div p.top-mini {
+  color: #ffffffcc;
+  font-size: 10px;
+  position: absolute;
+  top: 9%;
+  right: 8%;
+}
+.monthly-etebar .month-year-etebar div svg.calendar {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  top: 8%;
+  left: 8%;
+}
+.monthly-etebar .month-year-etebar div p.mid-mini {
+  color: #fff;
+  position: absolute;
+  top: 39px;
+  font-size: 13px;
+  /* font-weight: 400; */
+}
+.monthly-etebar .month-year-etebar div p.bottom-mini {
+  color: #fff;
+  position: absolute;
+  bottom: 10px;
+  font-size: 11px;
+  /* font-weight: 400; */
+}
+.monthly-etebar .month-year-etebar div button.more-inf-mini {
+  width: 44px;
+  height: 20px;
+  padding: 4px 6px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 9px;
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  outline: none;
+  border: none;
+  background-color: #fff;
+}
+
+.monthly-etebar div.bank {
+  border-radius: 10px;
+  background-image: url(../../../img/etebar/download\ \(1\).png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 104px;
+  background-color: #6b20ff;
+  padding-top: 3px;
+  padding-right: 4px;
+  margin: 13px auto;
+  position: relative;
+}
+.monthly-etebar div.bank p.bank-top {
+  color: #ffffffcc;
+  font-size: 12px;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+}
+.monthly-etebar div.bank svg.bank-logo {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  top: 10px;
+  left: 13px;
+}
+.monthly-etebar div.bank p.bank-price {
+  color: #fff;
+  font-size: 15px;
+  position: absolute;
+  top: 45px;
+  right: 15px;
+}
+.monthly-etebar div.bank a.quick-vam {
+    padding: 4px 6px;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: #1159FC;
+    background-color: #fff;
+    font-size: 10px;
+    border-radius: 15px;
+}

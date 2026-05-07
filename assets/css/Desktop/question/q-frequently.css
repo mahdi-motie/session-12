@@ -1,0 +1,65 @@
+section.q-frequently{
+    height: 1200px;
+    width:100%;
+    margin: 10px auto;
+    border-bottom: 1px solid #0c0c0c1e;
+}
+section.q-frequently .q-mark {
+  display: flex;
+  justify-content: center;
+  margin: 20px auto;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #19c0d30a;
+}
+section.q-frequently .q-mark div {
+  font-size: 18px;
+  color: #19bfd3;
+  width: 23px;
+  height: 23px;
+  border: 2px #19bfd3 solid;
+  text-align: center;
+  border-radius: 8px;
+  margin: 17px auto;
+    background-color: #19c0d30a;
+
+}
+section.q-frequently .text {
+  background-color: transparent;
+  margin: 0px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+section.q-frequently .text span {
+  background-color: transparent;
+  text-align: center;
+  font-size: 19px;
+  color: #0c0c0c;
+  margin: 0px auto;
+}
+section.q-frequently .flex{
+display: flex;
+flex-direction: column;
+gap: 10px;
+width: 65%;
+margin: 10px auto;
+}
+section.q-frequently .flex .container{
+width: 100%;
+height: 68px;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+border-bottom:1px solid #0c0c0c21;
+}
+section.q-frequently .flex .container span{
+font-size: 15px;
+color: #0c0c0c;
+line-height: 68px;
+}
+section.q-frequently .flex .container img{
+    width: 11px;
+}

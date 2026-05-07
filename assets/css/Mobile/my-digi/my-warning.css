@@ -1,0 +1,13 @@
+.my-warning{
+    width: 80%;
+    height: 99px;
+    margin: 20px auto;
+    border: 1px solid rgba(128, 128, 128, 0.208);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.my-warning p{
+    font-size: 13px;
+    color: orange;
+}

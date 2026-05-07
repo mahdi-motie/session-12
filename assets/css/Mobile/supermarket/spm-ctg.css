@@ -1,0 +1,45 @@
+.supermarket-ctg {
+    width: 100%;
+    height: 530px;
+    /* background-color: olive; */
+}
+.supermarket-ctg > p {
+    margin: 30px auto;
+    text-align: center;
+}
+.supermarket-ctg .spm-ctg {
+    width: 100%;
+    height: 480px;
+    /* background-color: lightblue; */
+    margin: 0px auto;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+.supermarket-ctg > .spm-ctg > .pdc-spm-ctg {
+    width: 140vw;
+    height: fit-content;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 25px;
+    padding: 15px;
+}
+.supermarket-ctg > .spm-ctg > .pdc-spm-ctg > div {
+    width: 110px;
+    height: 120px;
+    /* background-color: red; */
+    position: relative;
+    padding: 10px;
+}
+.supermarket-ctg > .spm-ctg > .pdc-spm-ctg > div > img {
+    width: 90px;
+    height: 90px;
+    align-items: center;
+    
+}
+.supermarket-ctg > .spm-ctg > .pdc-spm-ctg > div > p {
+    font-family: GIGI;
+    font-size: 13px;
+    text-align: center;
+    
+}

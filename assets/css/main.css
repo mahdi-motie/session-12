@@ -1,0 +1,7 @@
+@import url(./settings.css);
+
+@import url(./Mobile/mobile.css) only screen and (max-width: 1024px) and
+  (min-width: 340px);
+
+@import url(./Desktop/Desktop.css) only screen and
+  (min-width: 1025px);

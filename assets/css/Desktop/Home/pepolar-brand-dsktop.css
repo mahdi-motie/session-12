@@ -1,0 +1,47 @@
+.pepolar-brand-desktop{
+    margin: 130px auto;
+    width: 80%;
+    height: 250px;
+    border: 1px solid rgba(128, 128, 128, 0.308);
+    border-radius: 16px;
+}
+
+.pepolar-brand-desktop .brand-text-desktop{
+    /* margin-bottom: 2.5%;
+    margin-top: 2.5%; */
+    margin: 30px auto;
+    text-align: center;
+    
+}
+
+.pepolar-brand-desktop .brand-text-desktop h2{
+    font-weight: 600;
+    font-size: 25px;
+    height: 40px;
+    white-space: nowrap;
+}
+
+
+.pepolar-brand-desktop .brand-desktop .brandslider-desktop_swiper .swiper-wrapper .swiper-slide{
+    height: 5%;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 2.5%;
+}
+
+.pepolar-brand-desktop .brand-desktop .brandslider-desktop_swiper .swiper-wrapper .swiper-slide a{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    border-radius: 8px;
+    background-color: #fff;
+    width: 90px;
+    height: 140px;
+    width: 120px;
+}
+
+.pepolar-brand-desktop .brand-desktop .brandslider-desktop_swiper .swiper-wrapper .swiper-slide a img{
+    width: 140px;
+    height: 120px;
+    object-fit: contain;
+}

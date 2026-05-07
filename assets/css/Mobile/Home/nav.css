@@ -1,0 +1,264 @@
+nav.home-nav {
+  width: 100%;
+  height: 5.5%;
+  background: #F2F3F5;
+}
+
+nav.home-nav .nav-conteiner{
+  height: 6.5%;
+}
+
+.nav-conteiner .headslider .swiper {
+  width: 100%;
+  height: 66px;
+}
+
+nav.home-nav .nav-conteiner .headslider {
+  position: sticky;
+  top: 0;
+  z-index: 99999999999;
+  background-color: #F2F3F5;
+}
+.nav-conteiner .headslider .swiper .swiper-wrapper {
+  min-width: 660px;
+  max-width: 1025px;
+    height: 100%;
+    margin: 0 auto;
+}
+.nav-conteiner .headslider .swiper .swiper-wrapper .swiper-slide {
+  text-align: center !important;
+  font-size: 10px;
+  background: #fff;
+  border-radius: 8px;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: start !important;
+  gap: 10px !important;
+  flex-shrink: 1 !important;
+  border: 1px solid #b4b0b0;
+}
+
+.nav-conteiner .headslider .swiper .swiper-wrapper .swiper-slide img {
+  display: block;
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  margin-top: 5px;
+}
+
+.swiper-slide a h4 {
+  color: #000;
+  margin-top: 5px;
+}
+
+nav.home-nav .nav-conteiner .swiper .swiper-wrapper .slide-1 img {
+  margin-right: 5px;
+}
+
+nav.home-nav .nav-conteiner .headslider .swiper .swiper-wrapper .slide-2 {
+  background-color: #e40138;
+}
+
+nav.home-nav .nav-conteiner .swiper .swiper-wrapper .slide-2 h4 {
+  color: aliceblue;
+}
+
+nav.home-nav .nav-conteiner .swiper .swiper-wrapper .slide-4 img {
+  margin-right: 10px;
+}
+
+nav.home-nav .nav-conteiner .swiper .swiper-wrapper .slide-5 img {
+  margin-right: 4px;
+}
+
+nav.home-nav .nav-conteiner .swiper .swiper-wrapper .slide-6 img {
+  margin-right: 5px;
+}
+
+nav.home-nav .nav-conteiner .search-bar {
+  width: 90%;
+  height: 1%;
+  margin: 15px auto;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+  position: relative;
+  top: 0;
+  right: .5%;
+}
+
+nav.home-nav .nav-conteiner .search-bar form {
+  width: 85%;
+  height: 100%;
+  margin: 2px;
+}
+
+nav.home-nav .nav-conteiner .search-bar form input {
+  height: 40px;
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid #b4b0b0;
+  outline: none;
+  padding-right: 10px;
+}
+
+nav.home-nav .nav-conteiner .search-bar form input::placeholder {
+  font-family: IranYekan;
+  font-size: 16px;
+}
+
+nav.home-nav .nav-conteiner .search-bar .ring-btn {
+  width: 44px;
+  height: 44px;
+  background-color: #fff;
+  border: 1px solid #b4b0b0;
+  border-radius: 50%;
+}
+
+nav.home-nav .nav-conteiner .menu {
+  width: 100%;
+  height: 55px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+  background-color: #fff;
+  z-index: 9999999999999999;
+}
+
+nav.home-nav .nav-conteiner .menu .menu-layout {
+  width: 15%;
+  height: 100%;
+  white-space: nowrap;
+  display: flex !important;
+  flex-flow: column nowrap !important;
+  justify-content: end !important ;
+  align-items: center !important;
+}
+
+nav.home-nav .nav-conteiner .menu .menu-layout .layout-1 {
+  color: #000;
+  font-size: 10px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+nav.home-nav .nav-conteiner .menu .menu-layout .layout {
+  color: #b4b0b0;
+  font-size: 10px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+
+.swiper-2 {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slider {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slider img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+nav.home-nav .nav-conteiner .tabligh-header {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+}
+
+.nav-conteiner .tabligh-header .swiper-wrapper .swiper-slide {
+  border-radius: 17px;
+  border: unset;
+}
+
+.nav-conteiner .tabligh-header .swiper-wrapper .swiper-slide img {
+  border-radius: 16px;
+}
+
+nav.home-nav .nav-desktop{
+  display: none;
+}
+ 
+.story{
+  display: none;
+}
+
+.tabligh-desktop{
+  display: none;
+}
+
+.category-desktop{
+  display: none;
+}
+
+.best-sale-desktop{
+  display: none;
+}
+
+.add-desk-second{
+    display: none;
+}
+
+.addesk-desktop-first{
+    display: none;
+}
+
+
+.ad-desktop-3{
+    display: none;
+}
+
+.pepolar-brand-desktop{
+  display: none;
+}
+
+.main-category-desktop{
+  display: none;
+}
+
+.ad-desk-4{
+  display: none;
+}
+
+.ad-desk-5{
+  display: none;
+}
+
+.product-1{
+  display: none;
+}
+
+.most-sale{
+  display: none;
+}
+
+.product-2{
+  display: none;
+}
+
+.off-sale{
+  display: none;
+}
+
+.hot-hour-sale{
+  display: none;
+}
+
+.news-desk{
+  display: none;
+}

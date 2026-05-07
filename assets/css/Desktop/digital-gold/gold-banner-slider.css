@@ -1,0 +1,26 @@
+
+section.gold-banner{
+margin-top: 85px;
+
+}
+
+section.gold-banner .tabligh-header .headeratuoplay .swiper-wrapper {
+  width: 100%;
+  
+}
+section.gold-banner
+  .tabligh-header
+  .headeratuoplay
+  .swiper-wrapper
+  .swiper-slide {
+    width: 110%;
+}
+section.gold-banner
+  .tabligh-header
+  .headeratuoplay
+  .swiper-wrapper
+  .swiper-slide img{
+    width: 110%;
+    border-radius: 4px;
+    
+  }

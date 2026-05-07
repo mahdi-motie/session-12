@@ -1,0 +1,228 @@
+
+nav .nav-desktop {
+  width: 100%;
+  height: 150px;
+  border-bottom: 1.5px solid rgba(128, 128, 128, 0.337);
+  margin-bottom: 3%;
+  position: sticky !important;
+  z-index: 999999999999999999999999999999;
+  top: 0;
+}
+
+nav .nav-desktop .search {
+  height: 60%;
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: start  ;
+  gap: 1%;
+}
+
+nav .nav-desktop .search .logo {
+  width: 15%;
+  margin-top: 20px;
+}
+nav .nav-desktop .search .logo svg{
+  width: 100%;
+}
+
+nav .nav-desktop .search .search--bar {
+  width: 70%;
+}
+
+nav .nav-desktop .search .search--bar form {
+  /* width: 70%; */
+  height: 100%;
+  margin: 2px;
+}
+
+nav .nav-desktop .search .search--bar form input {
+  height: 44px;
+  width: 80%;
+  border-radius: 28px;
+  background-color: #d7d3d350;
+  margin-top: 20px;
+  outline: none;
+  border: none;
+  padding: 20px;
+}
+
+nav .nav-desktop .search .search--bar form input::placeholder {
+  font-family: IranYekan;
+  font-size: 12px;
+  padding: 12px;
+  color:#81858b;
+}
+nav .nav-desktop .search .notification {
+  width: 11%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+nav .nav-desktop .search .notification .bell {
+  cursor: pointer;
+}
+
+nav .nav-desktop .search .notification .user {
+  cursor: pointer;
+}
+
+nav .nav-desktop .search .notification .cart {
+  cursor: pointer;
+}
+
+nav .nav-desktop .nav-bar {
+  display: flex;
+  flex-flow: row nowrap;
+  width: 99%;
+  height: 40%;
+  justify-content: space-between;
+  padding: 0px 80px;
+}
+
+nav .nav-desktop .nav-bar .page-menu {
+  width: 55%;
+  display: flex;
+  flex-flow: row ;
+  align-items: center;
+  gap: 3%;
+}
+
+nav .nav-desktop .nav-bar .page-menu .sub-menu {
+  display: flex;
+  flex-flow: row ;
+  align-items: center;
+  gap: 10px;
+
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu .underline{
+   background-color: red;
+    height: 2px;
+    width: 0;
+    position: absolute;
+    bottom: -5px;
+     transition: 300ms;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu:hover .underline{
+  width: 100%;
+}
+nav .nav-desktop .nav-bar .page-menu .sub-menu svg{
+  width: 14px;
+}
+/* nav .nav-desktop .nav-bar .page-menu .sub-menu .text-sub {
+
+  
+} */
+nav .nav-desktop .nav-bar .page-menu .sub-menu .text-sub h2{
+  font-weight: 500;
+  font-size: 14px;
+  color: #3f4064;
+  width: 126px;
+   border-left: rgba(0, 0, 0, 0.11) solid 1px;
+}
+
+nav .nav-desktop .nav-bar .page-menu .link-page {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 20px;
+}
+
+nav .nav-desktop .nav-bar .page-menu .link-page a {
+  color: #62666d;
+  transition: 400ms ease-out;
+  white-space: nowrap;
+  height: 40px;
+  position: relative;
+  line-height: 40px;
+    
+
+}
+nav .nav-desktop .nav-bar .page-menu .link-page a div{
+   background-color: red;
+    height: 2px;
+    width: 0;
+    position: absolute;
+    bottom: -10px;
+     transition: 300ms;
+
+    
+}
+nav .nav-desktop .nav-bar .page-menu .link-page a:hover div{
+      width: 100%;
+}
+nav .nav-desktop .nav-bar .location {
+  display: flex;
+  align-items: center;
+  flex-flow: row nowrap;
+  gap: 10px;
+  cursor: pointer;
+}
+
+nav .nav-desktop .nav-bar .location .text-location {
+  font-size: 6px;
+  color: #3f4064;
+  font-weight: 100;
+}
+
+/* nav .nav-desktop .nav-bar .page-menu .link-page a:hover{
+    border-bottom: 2px solid #ed1944;
+} */
+
+nav .nav-conteiner .headslider {
+  display: none;
+}
+
+.category {
+  display: none;
+}
+
+.pepolar-brand {
+  display: none;
+}
+
+.jorab {
+  display: none;
+}
+
+.lop-top {
+  display: none;
+}
+
+.watch {
+  display: none;
+}
+
+.mouse {
+  display: none;
+}
+
+.bag {
+  display: none;
+}
+
+.sunglasses {
+  display: none;
+}
+
+.goshi {
+  display: none;
+}
+
+.charm {
+  display: none;
+}
+
+.ad-4 {
+  display: none;
+}
+
+.news {
+  display: none;
+}
+
+.footer {
+  display: none;
+}

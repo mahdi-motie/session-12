@@ -1,0 +1,117 @@
+section.all-shegeft {
+  width: 100%;
+  max-width: 1650px;
+  height: 2450px;
+
+  margin: 90px auto;
+  border-radius: 10px;
+  position: relative;
+  padding: 10px;
+  display: flex;
+}
+section.all-shegeft .main-content-txt {
+  width: fit-content;
+  position: absolute;
+  top: -25px;
+  right: 15px;
+  font-size: 18px;
+}
+section.all-shegeft .frame-view-shegeft {
+  width: 30%;
+  height: 100%;
+}
+section.all-shegeft .frame-view-shegeft p.ftl {
+  font-size: 19px;
+}
+section.all-shegeft .frame-view-shegeft .front-view-shegeft {
+  position: sticky;
+  top: 180px;
+  z-index: 999;
+  width: 95%;
+}
+section.all-shegeft
+  .frame-view-shegeft
+  .front-view-shegeft
+  .righ-side-filter-shegeft {
+  width: 100%;
+  /* height: 750px; */
+  padding: 15px;
+  border: 1px solid silver;
+  border-radius: 10px;
+  display: flex;
+  gap: 20px;
+  flex-flow: column wrap;
+  position: sticky;
+  top: 180px;
+  z-index: 999;
+}
+section.all-shegeft
+  .frame-view-shegeft
+  .front-view-shegeft
+  .righ-side-filter-shegeft
+  a {
+  width: 97%;
+  height: 40px;
+  /* background-color: red; */
+  font-size: 16px;
+  color: black;
+  font-weight: 400;
+  border-bottom: 1px solid lightblue;
+}
+section.all-shegeft
+  .frame-view-shegeft
+  .front-view-shegeft
+  .righ-side-filter-shegeft
+  .filter-bottuns-shegeft
+  button {
+  width: 30px;
+  height: 20px;
+  background-color: green;
+}
+section.left-side-contents {
+  width: 100%;
+  max-width: 1650px;
+}
+section.left-side-contents .left-side-items-shegeft {
+  width: 100%;
+  display: grid;
+  /* grid-template-columns: repeat(5, 1fr); */
+}
+section.left-side-contents .left-side-items-shegeft .card:hover {
+  box-shadow: 1px 2px 8px silver;
+  width: 100%;
+}
+section.left-side-contents .left-side-items-shegeft .card {
+  width: 100%;
+  height: 400px;
+  padding: 10px;
+  align-items: center;
+  justify-content: center;
+  /* background-color: red; */
+  border: 1px solid #f0f0f1;
+  position: relative;
+}
+section.left-side-contents .left-side-items-shegeft .card img {
+  width: 240px;
+  height: 240px;
+}
+section.left-side-contents .left-side-items-shegeft .card p.card-des-shegeft {
+    font-size: 12px;
+    position: absolute;
+    bottom: 17%;
+    right: 15px;
+}
+section.left-side-contents .left-side-items-shegeft .card p.off-price0-shegeft {
+    font-size: 15px;
+    font-weight: 400;
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+}
+
+
+section.left-side-contents .left-side-items-shegeft .card .card-des-shegeft {
+  width: 200px;
+  text-align: right;
+  font-size: 12px;
+}

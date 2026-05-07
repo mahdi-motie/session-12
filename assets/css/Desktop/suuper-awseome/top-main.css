@@ -1,0 +1,18 @@
+.suggest-super-banner {
+  width: 100%;
+  max-width: 1650px;
+  height: 64px;
+  position: relative;
+  background-color: red;
+  margin: 0px auto;
+}
+.suggest-super-banner .suggest-main-top-banner {
+    width: 100%;
+    max-width: 1650px;
+    height: 64px;
+}
+.suggest-super-banner .suggest-main-top-banner svg {
+    background-color: #ef394e;
+    width: 100%;
+    height: 100%;
+}

@@ -1,0 +1,23 @@
+section.gold-request {
+  width: 90%;
+  height: 48px;
+  border: rgb(166, 206, 208) 1px solid;
+  border-radius: 6px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 5px;
+}
+section.gold-request img {
+  width: 20px;
+  color: transparent;
+  filter: brightness(0) saturate(100%) invert(75%) sepia(0%) saturate(0%)
+    hue-rotate(0deg) brightness(93%) contrast(88%);
+}
+section.gold-request span{
+    color: #a6ced0;
+        font-size: 15px;
+    font-weight: 500;
+    line-height: 47px;
+}

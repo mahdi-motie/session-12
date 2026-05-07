@@ -1,0 +1,139 @@
+.most-sale{
+    width: 87%;
+    height: 570px;
+    margin: 50px auto;
+    border: #3f40647b 1px solid;
+    border-radius: 16px;
+}
+
+.most-sale .text-most-sale{
+    height: 50px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+.most-sale .text-most-sale h2{
+    font-size: 23px;
+    width: 30%;
+    margin: 0 auto;
+    height: 40px;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.most-sale .most-sale-desktop{
+    width: 100%;
+    height: 450px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide{
+    height: 100%;
+    width: 25%;
+    background-color: #fff;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale{
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .top-most-desktop{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    gap: 20px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .top-most-desktop img{
+    width: 100px;
+    height: 100px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .top-most-desktop span{
+    width: 20px;
+    height: 100px;
+    font-size: 40px;
+    color: #19bfd3;
+    margin-top: 5%;
+    margin-right: 8px;
+    margin-left: 8px;
+    font-weight: bolder;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .top-most-desktop h3{
+    color: #3f4064;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 7%;
+    white-space: wrap;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .mid-most-desktop{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    gap: 20px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .mid-most-desktop img{
+    width: 100px;
+    height: 100px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .mid-most-desktop span{
+    width: 20px;
+    height: 100px;
+    font-size: 40px;
+    color: #19bfd3;
+    margin-top: 5%;
+    margin-right: 8px;
+    margin-left: 8px;
+    font-weight: bolder;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .mid-most-desktop h3{
+    color: #3f4064;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 7%;
+    white-space: wrap;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .bottom-most-desktop{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    gap: 20px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .bottom-most-desktop img{
+    width: 100px;
+    height: 100px;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .bottom-most-desktop span{
+    width: 20px;
+    height: 100px;
+    font-size: 40px;
+    color: #19bfd3;
+    margin-top: 5%;
+    margin-right: 8px;
+    margin-left: 8px;
+    font-weight: bolder;
+}
+
+.most-sale .most-sale-desktop .most-sale_swiper .swiper-wrapper .swiper-slide .card-most-sale .bottom-most-desktop h3{
+    color: #3f4064;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 7%;
+    white-space: wrap;
+}

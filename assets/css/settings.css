@@ -1,0 +1,132 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: GIGI !important;
+}
+@font-face {
+  font-family: GIGI;
+  src: url(../fonts/iranyekanwebmedium.2d4f96e5.2d4f96e5.woff);
+}
+
+@font-face {
+  font-family: IranYekan;
+  src: url(../fonts/iranyekanwebmedium.2d4f96e5.2d4f96e5.woff);
+}
+
+html {
+  font-family: IranYekan;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+/* p, h1,h2,h3,h4,h5,h6, a, span {
+  font-family: IranYekan;
+} */
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  /* background: #444; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 1025px) {
+  .spm-nvو .search-bar-spm,
+  .dsk-spm-svg,
+  .headslider,
+  .adress,
+  .menu,
+  .search-bar-spm,
+  .mbl-ctg-txt,
+  .pdc-spm-ctg {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .supermarket-desktop-version,
+  .dsk-ctg-items,
+  footer {
+    display: none;
+  }
+}
+
+@media (min-width: 1025px) {
+  .dsk-spm-svg {
+    display: block;
+  }
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.swiper {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 1025px) {
+  .left-side-items-shegeft {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+}
+
+@media (min-width: 1280px) {
+  .left-side-items-shegeft {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  
+}
+
+@media (min-width: 1440px) {
+  .left-side-items-shegeft {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+}
+
+@media (min-width: 1676px) {
+  .left-side-items-shegeft {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  
+}

@@ -1,0 +1,59 @@
+nav.gold-dir {
+  width: 100%;
+  height: 84px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 10px;
+  position: fixed;
+  top: 0px;
+  z-index: 9999999;
+  /* padding: 20px 10px; */
+ box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 0px 0px;
+
+}
+nav.gold-dir .gol{
+  width: 48px;
+  height: 48px;
+  margin-top: 17px;
+}
+nav.gold-dir .gol img {
+  width: 48px;
+}
+nav.gold-dir span {
+  width: 50%;
+  direction: rtl;
+  line-height: 88px;
+  color: rgb(1, 73, 75);
+  font-size: 20px;
+  font-weight: 600;
+}
+nav.gold-dir a.svg {
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  border: 1px #767676 solid;
+  border-radius: 50%;
+  margin-top: 20px;
+}
+
+nav.gold-dir a.svg svg {
+  width: 22px;
+}
+nav.gold-dir a.button {
+    height: 48px;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  border: 1px #8e8e8e solid;
+  line-height: 48px;
+  padding:  0px 10px;
+  font-size: 14px;
+  color: #333333;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+nav.gold-dir a.button img{
+width: 16px;
+}

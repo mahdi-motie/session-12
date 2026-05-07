@@ -1,0 +1,63 @@
+.bag .bag-forosh .bag_swiper{
+    width: 100%;
+    height: 5%;
+    margin: 2% auto;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 10px;
+}   
+
+.bag .bag-forosh .bag_swiper .swiper-slide{
+    width: 20%;
+    height: 100%;
+    outline: unset;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.bag .bag-forosh .bag_swiper .swiper-slide img{
+    object-fit: contain;
+    border-radius: 8px;     
+}
+
+.bag .bag-forosh .bag_swiper .swiper-slide .bag-body{
+    background: #fff;
+    height: 130px;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.bag .bag-forosh .bag_swiper .swiper-slide .bag-body span {
+    font-size: 14px;
+}
+.bag .bag-forosh .bag_swiper .swiper-slide .bag-body p{
+    font-size: 11px;
+    font-weight: normal;
+    margin-bottom: 15px;
+    margin-top: 15%;
+}
+
+.bag .bag-text h2{
+    font-size: 14px;
+    font-weight: bold;
+     margin-right: 15px;
+}
+
+.bag .bag-text h4{
+    margin-top: 1%;
+    font-size: 12px;
+    font-weight: lighter;
+    margin-bottom: 2%;
+     margin-right: 15px;
+}
+
+.bag{
+    margin-top: 5%;
+    border-bottom: 1px solid #e2e2e4;
+    border-top: 1px solid #e2e2e4;
+    padding: 10px;
+}

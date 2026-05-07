@@ -1,0 +1,61 @@
+section.q-ctg {
+  width: 70%;
+  height: 616px;
+  display: flex;
+  flex-direction: column;
+  margin: 30px auto;
+}
+section.q-ctg .q-ctg-title {
+  width: 100%;
+  height: 124px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+section.q-ctg .q-ctg-title svg {
+  padding: 16px;
+  border-radius: 50%;
+  background-color: rgba(15, 171, 198, 0.05);
+  margin: 10px auto;
+  color: #19bfd3;
+}
+section.q-ctg .q-ctg-title span {
+    font-size: 19px ;
+    color: #0c0c0c;
+    margin: 0px auto;
+}
+section.q-ctg .q-ctg-flex{
+    width: 84%;
+    height: 333px;
+    display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+   grid-template-rows:1fr 1fr 1fr ;
+   margin: 50px auto;
+   /* row-gap: 10px; */
+   
+}
+section.q-ctg .q-ctg-flex .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    width: 198px;
+    height: 111px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.118);
+    border-left:1px solid rgba(0, 0, 0, 0.118);
+}
+section.q-ctg .q-ctg-flex .container svg{
+    width: 40px;
+    margin: 0px auto;
+}
+section.q-ctg .q-ctg-flex .container svg path{
+    fill: #0c0c0c68;
+}
+section.q-ctg .q-ctg-flex .container span{
+margin: 0px auto;
+font-size: 12px;
+color: #3f4064;
+font-weight: 500;
+}

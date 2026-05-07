@@ -1,0 +1,68 @@
+.dastebandih {
+    width: 100%;
+    max-width: 1650px;
+    height: 2%;
+    margin: 0 auto;
+}
+
+.dastebandih .category-shegeft{
+    width: 100%;
+    height: 100%;
+}
+
+.dastebandih .category-shegeft .category-shegeft_swiper{
+    width: 100%;
+    height: 100%;
+}
+
+.dastebandih .category-shegeft .category-shegeft_swiper .swiper-wrapper{
+    width: 100%;
+    height: 100%;
+}
+
+
+.dastebandih .category-shegeft .category-shegeft_swiper .swiper-wrapper .swiper-slide{
+    /* background-color: #fff; */
+    width: 100%;
+    height: 100%;
+}
+
+.dastebandih .category-shegeft .category-shegeft_swiper .swiper-wrapper .swiper-slide .card{
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.dastebandih .category-shegeft .category-shegeft_swiper .swiper-wrapper .swiper-slide .card .img-bg{
+    /* background: linear-gradient(315deg, #e03d96, #7d4c9e);
+    border-radius: 50%; */
+    width: 100%;
+    height: 110%;
+}
+
+.dastebandih .category-shegeft .category-shegeft_swiper .swiper-wrapper .swiper-slide .card .img-bg img{
+    /* border-radius: 50%; */
+    width: 100%;
+    height: 100%;
+    margin:  10px auto; 
+    object-fit: cover;
+    /* border: 2px solid #e03d96; */
+}
+.dastebandih .category-shegeft .category-shegeft_swiper .swiper-wrapper .swiper-slide .card .img-bg img.toys{
+    /* border-radius: 50%; */
+    width: 100%;
+    height: 100%;
+    margin:  20px auto; 
+    object-fit: cover;
+    /* border: 2px solid #e03d96; */
+}
+
+.dastebandih .category-shegeft .category-shegeft_swiper .swiper-wrapper .swiper-slide .card .body p{
+    font-size: 15px;
+    font-weight: normal;
+    line-height: 145%;
+    white-space: wrap;
+    margin-top: 15px;
+}

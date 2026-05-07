@@ -1,0 +1,31 @@
+section.kif-pool {
+    width: 90%;
+    max-width: 550px;
+    height: 60px;
+    margin: 15px auto;
+}
+.kif-pool .etebar-kifpool {
+    width: 100%;
+    height: 100%;
+    /* background-color: #1159FC; */
+    border-radius: 8px;
+    border: 1px solid #DFE1E5;
+    padding: 15px;
+    position: relative;
+}
+
+.kif-pool .etebar-kifpool svg {
+    position: absolute;
+    top: 17px;
+}
+.kif-pool .etebar-kifpool p.etebar {
+    font-size: 13px;
+    position: absolute;
+    top: 20px;
+    right: 45px;
+}
+.kif-pool .etebar-kifpool svg.arrow {
+    position: absolute;
+    top: 17px;
+    left: 5%;
+}
